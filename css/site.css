@@ -340,3 +340,8 @@ blockquote{margin:0}.praise blockquote p{text-wrap:pretty;max-width:none}
 .s1{grid-column:1/-1;background:var(--red)}.s1 img{aspect-ratio:16/8}.s1 span,.s2 span{padding-left:var(--gut)}.s1 b{font-size:min(15vw,250px);line-height:.8}
 .s1:hover,.s1:focus-visible{background:#fff;color:#000}.s2{background:#fff;color:#000}.s2 img,.s3 img{aspect-ratio:1/1;object-position:50% 20%}
 @media(max-width:900px){.stages{grid-template-columns:minmax(0,1fr)}.stages span{padding-inline:var(--gut);font-size:19px}.s1 img{aspect-ratio:4/3}}
+
+.hire .wrap{display:flex;flex-wrap:wrap;gap:22px 5vw;align-items:center;justify-content:space-between;padding-bottom:clamp(50px,6vw,90px)}
+.hire p{font-size:clamp(20px,1.7vw,25px);line-height:1.4;max-width:33em}.hire .btn{flex:none}
+.index:has(+.hire){padding-bottom:clamp(36px,4vw,60px)}
+.pitch{font-size:clamp(20px,1.8vw,27px);line-height:1.38;margin-top:28px}
