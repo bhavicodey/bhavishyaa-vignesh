@@ -331,3 +331,12 @@ blockquote{margin:0}.praise blockquote p{text-wrap:pretty;max-width:none}
   .sky h2{font-size:min(26vw,24svh)}
   .life{grid-template-columns:minmax(0,1fr);grid-template-rows:none;padding-right:0}.life .l1{grid-row:auto}.life p,.l3{padding-inline:var(--gut)}.l2{padding-top:24px}.stints span{font-size:19px;padding-bottom:6px}
 }
+
+/* More stages */
+.stages{display:grid;grid-template-columns:1fr 1fr;background:#000}
+.stages>*{display:flex;flex-direction:column;text-decoration:none}.stages img{width:100%;object-fit:cover}
+.stages span{padding:clamp(20px,2.2vw,34px) var(--gut) clamp(38px,4.4vw,70px) 28px;font-size:21px;line-height:1.4;flex:1}
+.stages b{display:block;font:900 clamp(50px,6.8vw,116px)/.86 var(--disp);letter-spacing:-.012em;margin-bottom:.16em;text-wrap:balance}
+.s1{grid-column:1/-1;background:var(--red)}.s1 img{aspect-ratio:16/8}.s1 span,.s2 span{padding-left:var(--gut)}.s1 b{font-size:min(15vw,250px);line-height:.8}
+.s1:hover,.s1:focus-visible{background:#fff;color:#000}.s2{background:#fff;color:#000}.s2 img,.s3 img{aspect-ratio:1/1;object-position:50% 20%}
+@media(max-width:900px){.stages{grid-template-columns:minmax(0,1fr)}.stages span{padding-inline:var(--gut);font-size:19px}.s1 img{aspect-ratio:4/3}}
