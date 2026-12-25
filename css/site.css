@@ -40,7 +40,7 @@ figcaption,.fine{font-size:15px;line-height:1.4;color:var(--grey);margin-top:10p
 
 /* Navigation: a ground track with the sections as stations. */
 #track{position:fixed;inset:auto 0 0;height:var(--track);z-index:50;background:#000;display:flex;align-items:stretch;border-top:1px solid #3a3132}
-#track .who{font:900 27px/1 var(--disp);text-decoration:none;display:flex;align-items:center;padding:0 var(--gut);background:var(--red);flex:none;transition:background .2s,color .2s}
+#track .who{white-space:nowrap;font:900 27px/1 var(--disp);text-decoration:none;display:flex;align-items:center;padding:0 var(--gut);background:var(--red);flex:none;transition:background .2s,color .2s}
 #track .who:hover{background:#fff;color:#000}
 .orbit{position:relative;flex:1;margin-inline:26px var(--gut)}
 .orbit svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
