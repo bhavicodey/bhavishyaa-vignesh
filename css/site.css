@@ -280,9 +280,6 @@ figcaption,.fine{font-size:15px;line-height:1.4;color:var(--grey);margin-top:10p
 .japan-copy p{max-width:30em}.japan-copy p+p{margin-top:18px}.japan-copy .big{max-width:20em}.japan+.index{padding-top:clamp(50px,6vw,90px)}
 @media(max-width:900px){.japan{grid-template-columns:minmax(0,1fr);padding:0 0 44px;gap:30px}.japan-copy{padding:0 var(--gut)}}
 
-.japan .hall,.japan .son{position:relative;overflow:clip;height:min(56vw,860px)}
-.japan .hall img,.japan .son img{height:100%;object-fit:cover}.japan .hall img{object-position:50% 60%}.japan .son{margin-right:calc(var(--gut)*-1);margin-left:-5vw}
-.japan .hall figcaption,.japan .son figcaption{position:absolute;left:0;bottom:0;margin:0;background:#000;color:#fff;padding:9px 16px 9px}
 
 /* Featured projects */
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#000}
@@ -329,7 +326,6 @@ blockquote{margin:0}.praise blockquote p{text-wrap:pretty;max-width:none}
 @media(max-width:900px){
   .duo,.praise-row,.post,.tv .wrap,.who-am,.stints li,.so2{grid-template-columns:minmax(0,1fr)}
   .duo a,.duo a:first-child{padding-inline:var(--gut)}.duo img,.duo a:first-child img,.duo a+a img{margin-left:calc(var(--gut)*-1);width:calc(100% + 2*var(--gut))}.duo b{font-size:min(22.4vw,180px)}.tv img{aspect-ratio:5/4;object-position:50% 40%}
-  .japan .hall,.japan .son{margin:0;height:auto}.japan .hall img,.japan .son img{height:auto}.japan .son{margin-top:-30px}.japan{padding-bottom:0}.japan .hall{margin-top:14px}
   .post span{padding:22px var(--gut) 30px}
   .who-am{padding:0 0 50px;gap:28px}.who-am div{padding-inline:var(--gut)}
   .sky h2{font-size:min(26vw,24svh)}
