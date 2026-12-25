@@ -320,3 +320,38 @@ $$('.bench').forEach(list => {
   if (!still) whileVisible(c, dt => { t += dt / 1000; fade = Math.min(1, fade + dt / 900); stress += (.03 - stress) * dt / 1700; draw(); });
 }
 }
+
+/* ---------- About: clear the smoke, see the sky ---------- */
+(() => {
+  const c = document.getElementById('smoke'); if (!c) return;
+  const x = c.getContext('2d'), fog = document.createElement('canvas'), f = fog.getContext('2d'), sky = document.createElement('canvas'), k = sky.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W = 0, H = 0, on = false, raf = 0, last = null, wander = 0, touched = 0;
+  const amber = a => { const g = f.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#e8821a'); g.addColorStop(.42, '#c23a0d'); g.addColorStop(1, '#3d0705'); f.globalAlpha = a; f.fillStyle = g; f.fillRect(0, 0, W, H); f.globalAlpha = 1; };
+  const size = () => {
+    const r = c.getBoundingClientRect(); if (!r.width) return;
+    W = Math.round(r.width / 1.5); H = Math.round(r.height / 1.5);
+    [c, fog, sky].forEach(e => { e.width = W; e.height = H; });
+    k.fillStyle = '#000'; k.fillRect(0, 0, W, H);
+    let s = 7; const rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
+    for (let i = 0; i < W * H / 900; i++) { const b = rnd(); k.fillStyle = `rgba(255,255,255,${.25 + b * .75})`; const z = b > .97 ? 2.2 : b > .8 ? 1.4 : .9; k.fillRect(rnd() * W, rnd() * H, z, z); }
+    amber(1); if (still) { wipe(W * .72, H * .3, H * .34, 1); }
+    draw();
+  };
+  const wipe = (px, py, r, a) => { const g = f.createRadialGradient(px, py, 0, px, py, r); g.addColorStop(0, `rgba(0,0,0,${a})`); g.addColorStop(1, 'rgba(0,0,0,0)'); f.globalCompositeOperation = 'destination-out'; f.fillStyle = g; f.fillRect(px - r, py - r, r * 2, r * 2); f.globalCompositeOperation = 'source-over'; };
+  const draw = () => { x.drawImage(sky, 0, 0); x.drawImage(fog, 0, 0); };
+  const tick = t => {
+    if (!on) return;
+    if (t - touched > 2500) { wander += .008; wipe(W * (.62 + .26 * Math.cos(wander)), H * (.3 + .16 * Math.sin(wander * 1.7)), Math.min(W, H) * .22, .09); }
+    amber(.006); draw(); raf = requestAnimationFrame(tick);
+  };
+  const move = e => {
+    if (!W || still) return; const r = c.getBoundingClientRect(), px = (e.clientX - r.left) / r.width * W, py = (e.clientY - r.top) / r.height * H, R = Math.min(W, H) * .2;
+    const n = last ? Math.min(12, Math.ceil(Math.hypot(px - last[0], py - last[1]) / (R * .3))) || 1 : 1;
+    for (let i = 1; i <= n; i++) wipe(last ? last[0] + (px - last[0]) * i / n : px, last ? last[1] + (py - last[1]) * i / n : py, R, .32);
+    last = [px, py]; touched = performance.now();
+  };
+  c.parentElement.addEventListener('pointermove', move); c.parentElement.addEventListener('pointerleave', () => { last = null; });
+  new ResizeObserver(size).observe(c);
+  new IntersectionObserver(([e]) => { cancelAnimationFrame(raf); on = e.isIntersecting && !still; if (on) raf = requestAnimationFrame(tick); }).observe(c);
+})();

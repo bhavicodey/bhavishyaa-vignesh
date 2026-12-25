@@ -16,7 +16,7 @@
 <link rel="preload" as="image" href="img/tedx-close.jpg">
 <link rel="stylesheet" href="css/site.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Bhavishyaa Vignesh","knowsAbout":["Earth observation","Satellite edge computing","Wildfire detection","Autonomous rovers"],"sameAs":["https://www.linkedin.com/in/bhavishyaa-vignesh-217626216","https://x.com/bhavicodey","https://github.com/bhavicodey","https://bhavishyaavignesh.substack.com"]}
+{"@context":"https://schema.org","@type":"Person","name":"Bhavishyaa Vignesh","knowsAbout":["Earth observation","Satellite edge computing","Wildfire detection","Autonomous rovers"],"sameAs":["https://www.linkedin.com/in/bhavishyaa-vignesh-217626216","https://github.com/bhavicodey"]}
 </script>
 </head>
 <body>
@@ -58,10 +58,26 @@
   <figure><img class="swath" src="img/masason.jpg" width="1486" height="989" alt="Bhavishyaa Vignesh speaking into a microphone in Japan, in front of a screen showing her name and the words consistency is strength"></figure>
   <div class="japan-copy">
     <h2>I just went to Japan</h2>
-    <p class="big">I went as a Masason Scholar and heard Masayoshi Son, the founder of SoftBank, talk.</p>
-    <p>I got on stage too. This is me speaking at the Masason Foundation’s 10th anniversary event.</p>
+    <p class="big">I went as a Masason Scholar and heard Masayoshi Son, the founder of SoftBank, talk. I’m still in awe.</p>
+    <p>I met scholars from across the world, including four people who finished their PhDs at 16. I also spoke on a panel called Astronomy × Peace, about the responsibilities future researchers have as science and technology advance.</p>
     <p><a class="lnk" href="#awards">About the scholarship</a></p>
   </div>
+  <figure class="hall"><img src="img/japan-hall.jpg" width="884" height="700" loading="lazy" alt="Dozens of young scholars talking in a hotel ballroom"><figcaption>Everyone at the gathering in Japan.</figcaption></figure>
+  <figure class="son"><img src="img/japan-son.jpg" width="613" height="730" loading="lazy" alt="View over the audience of Masayoshi Son on stage"><figcaption>My view of Masayoshi Son’s talk.</figcaption></figure>
+</section>
+<section class="duo" aria-label="Featured projects">
+  <a href="#watchtower">
+    <img class="swath" src="img/watchtower-title.jpg" width="1211" height="676" loading="lazy" alt="Watchtower title card over a view of Earth from orbit, made with Cerebras and TKS">
+    <b>Watchtower</b>
+    <q>Great stuff. Really well thought out application of low latency inference.</q>
+    <span>Andrew Feldman, founder and CEO of Cerebras, on our wildfire app</span>
+  </a>
+  <a href="#sulfur-scout">
+    <img class="swath" src="img/so2-talk.jpg" width="1120" height="989" loading="lazy" alt="Bhavishyaa Vignesh presenting Sulfur Scout">
+    <b>Sulfur Scout</b>
+    <q class="plain">Winner of the Tri-Valley Air Quality and Climate Award</q>
+    <span>It maps sulfur dioxide pollution anywhere on Earth, from orbit</span>
+  </a>
 </section>
 <section class="index">
   <ul class="wrap">
@@ -154,12 +170,25 @@
 </div>
 
 <div class="view" data-view="projects" data-title="Projects">
+<section class="menu ptop"><div class="wrap"><h2>Projects</h2></div></section>
+<section class="duo" aria-label="Featured projects">
+  <a href="#watchtower">
+    <img class="swath" src="img/watchtower-title.jpg" width="1211" height="676" loading="lazy" alt="Watchtower title card over a view of Earth from orbit, made with Cerebras and TKS">
+    <b>Watchtower</b>
+    <q>Great stuff. Really well thought out application of low latency inference.</q>
+    <span>Andrew Feldman, founder and CEO of Cerebras, on our wildfire app</span>
+  </a>
+  <a href="#sulfur-scout">
+    <img class="swath" src="img/so2-talk.jpg" width="1120" height="989" loading="lazy" alt="Bhavishyaa Vignesh presenting Sulfur Scout">
+    <b>Sulfur Scout</b>
+    <q class="plain">Winner of the Tri-Valley Air Quality and Climate Award</q>
+    <span>It maps sulfur dioxide pollution anywhere on Earth, from orbit</span>
+  </a>
+</section>
 <section class="menu more">
   <div class="wrap">
-    <h2>Projects</h2>
+    <h3>More projects</h3>
     <ul class="bench">
-      <li><a href="#watchtower"><b>Watchtower</b><span>Reads satellite fire detections and explains what they could mean. Built on Cerebras.</span></a><img src="img/watchtower.jpg" width="1700" height="1020" loading="lazy" alt="Watchtower’s interface"></li>
-      <li><a href="#sulfur-scout"><b>Sulfur Scout</b><span>Maps sulfur dioxide pollution anywhere on Earth from orbit.</span></a><img src="img/so2-talk.jpg" width="1120" height="989" loading="lazy" alt="Bhavishyaa Vignesh presenting Sulfur Scout"></li>
       <li><a href="#mars"><b>Mars rovers</b><span>Teaching a rover to steer around the sand. The one FOX and NBC covered.</span></a><img src="img/mpc.jpg" width="1021" height="796" loading="lazy" alt="Plot of a simulated rover path"></li>
       <li><a href="#peacemaker"><b>PeaceMaker</b><span>A VR headset for homesick astronauts. Canadian Space Agency grand prize.</span></a><img src="img/csa-portrait.jpg" width="334" height="342" loading="lazy" alt="Bhavishyaa Vignesh in a Canadian Space Agency T-shirt"></li>
       <li><a href="#tasty-toolbox"><b>The Tasty Toolbox</b><span>Recipes that work for everyone at the table.</span></a><img src="img/toi.jpg" width="604" height="451" loading="lazy" alt="The Times of India page about Bhavishyaa Vignesh"></li>
@@ -183,10 +212,24 @@
         <p class="big">It reads NASA’s satellite fire detections and tells you, in plain language, what they could mean.</p>
         <div>
           <p>A hotspot on a map isn’t an answer. It could be a wildfire, a controlled burn or a hot factory roof. Watchtower pulls live detections from NASA FIRMS, groups them, works out distance and bearing, adds the wind and the nearest fire stations and hospitals, then reasons through it one step at a time with every step shown.</p>
-          <p>Alexei Manuel, Ved Sunkari, Anand Ajith and I built it on Cerebras’ fast inference for the Cerebras and TKS challenge in 2026. We were hackathon finalists, and Cerebras’ CEO Andrew Feldman and strategy chief Andy Hock both praised it publicly.</p>
+          <p>Alexei Manuel, Ved Sunkari, Anand Ajith and I built it on Cerebras’ fast inference for the Cerebras and TKS challenge in 2026. We were hackathon finalists.</p>
         </div>
       </div>
     </div>
+    <section class="praise">
+      <div class="wrap">
+        <h3>What Cerebras said</h3>
+        <blockquote class="ceo"><p>“Great stuff. Really well thought out application of low latency inference.”</p><footer><b>Andrew Feldman</b> Founder and CEO, Cerebras</footer></blockquote>
+        <div class="praise-row">
+          <blockquote><p>“Love to see fast inference applied to space data for geo applications like this for time critical insights and decision making — awesome work Bhavishyaa and team!”</p><footer><b>Andy Hock</b> Chief Strategy Officer, Cerebras</footer></blockquote>
+          <div>
+            <blockquote><p>“Great work team!”</p><footer><b>Cerebras</b> The company’s own account</footer></blockquote>
+            <blockquote><p>“Awesome!”</p><footer><b>Marc Zakher</b> Vice-President and General Manager, Cerebras</footer></blockquote>
+          </div>
+        </div>
+      </div>
+      <a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7427163268718252032/"><img class="swath" src="img/watchtower-title.jpg" width="1211" height="676" loading="lazy" alt="Watchtower title card over a view of Earth from orbit, made with Cerebras and TKS"><span>They were commenting on our launch post, which has been seen more than 16,000 times. <u>See it on LinkedIn</u></span></a>
+    </section>
     <figure class="shot"><img class="swath" src="img/watchtower.jpg" width="1700" height="1020" loading="lazy" alt="Watchtower's interface: a compass ring around a location with fire clusters, distances, and a written risk assessment"><figcaption>The current build in demo mode, running on sample data.</figcaption></figure>
     <div class="wrap relay" id="relay">
       <p class="relay-say" aria-live="polite"></p>
@@ -204,7 +247,7 @@
       <p class="big">You can’t see sulfur dioxide. A satellite 824 km up can.</p>
       <div class="cols">
         <p>Pick a place and a date range, and Sulfur Scout maps how much SO₂ was in the air there. It uses readings from ESA’s Sentinel-5P satellite, processed with Python and Google Earth Engine, so anyone can check the pollution over their own town. I built it with my mentor at SkyServe, Adithya Kothandhapani.</p>
-        <p>It won a silver award at the Alameda County Science and Engineering Fair and the Tri-Valley Air Quality and Climate Award in 2025. <a href="https://so2tracker.streamlit.app/">Open the app</a> (it sleeps when nobody’s using it, so give it a minute to wake up).</p>
+        <p>It also won silver at the 2025 Alameda County Science and Engineering Fair. <a href="https://so2tracker.streamlit.app/">Open the app</a> (it sleeps when nobody’s using it, so give it a minute to wake up).</p>
       </div>
       <div class="so2">
         <figure><img src="img/so2-app.jpg" width="1400" height="680" loading="lazy" alt="Sulfur Scout showing a circular map of sulfur dioxide concentration over Florida"><figcaption>Sulfur Scout over central Florida, January 2020.</figcaption></figure>
@@ -212,6 +255,16 @@
       </div>
     </div>
   </article>
+<section class="tv">
+  <figure><img class="swath" src="img/tvaqca-award.jpg" width="1179" height="648" loading="lazy" alt="Phil Bowman standing between Bhavishyaa Vignesh, on the right, and another student, both holding award certificates"></figure>
+  <div class="wrap">
+    <h3>Tri-Valley Air Quality and Climate Award</h3>
+    <div>
+      <p class="big">The Tri-Valley Air Quality Climate Alliance picked Sulfur Scout as its 2025 middle school winner.</p>
+      <p>Phil Bowman, the alliance’s co-chair, presented it to me at the Alameda County Science and Engineering Fair. Afterwards I demoed the app for their oversight committee.</p>
+    </div>
+  </div>
+</section>
   <p class="next"><a href="#projects">All projects</a> <a class="go" href="#mars">Next: Mars rovers</a></p>
 </div>
 
@@ -337,6 +390,16 @@
   </div>
 </section>
 <a class="flash" href="#peacemaker"><span class="wrap"><b>Grand prize, Canadian Space Agency</b><span>For PeaceMaker, my headset for astronauts’ mental health. Ontario’s Education Minister also gave me a Certificate of Citation. See the project.</span></span></a>
+<section class="tv">
+  <figure><img class="swath" src="img/tvaqca-award.jpg" width="1179" height="648" loading="lazy" alt="Phil Bowman standing between Bhavishyaa Vignesh, on the right, and another student, both holding award certificates"></figure>
+  <div class="wrap">
+    <h3>Tri-Valley Air Quality and Climate Award</h3>
+    <div>
+      <p class="big">The Tri-Valley Air Quality Climate Alliance picked Sulfur Scout as its 2025 middle school winner.</p>
+      <p>Phil Bowman, the alliance’s co-chair, presented it to me at the Alameda County Science and Engineering Fair. Afterwards I demoed the app for their oversight committee.</p>
+    </div>
+  </div>
+</section>
 <section class="about"><div class="wrap"><h2>All of them</h2>
     <dl class="ledger">
       <div><dt>Masason Foundation Scholar</dt><dd>2026</dd></div>
@@ -351,21 +414,36 @@
 </div>
 
 <div class="view" data-view="about" data-title="About">
-<section class="about">
+<section class="sky">
+  <canvas id="smoke" aria-hidden="true"></canvas>
   <div class="wrap">
     <h2>I grew up looking up.</h2>
-    <div class="me">
-      <figure><img src="img/portrait.jpg" width="400" height="400" loading="lazy" alt="Portrait of Bhavishyaa Vignesh"></figure>
-      <div>
-        <p>One day I was walking home from school with my two best friends and the whole sky was amber. One of them asked what it was, and I didn’t have an answer. I’ve been working on that answer ever since.</p>
-        <p>I’m a student, and most of what I know about satellites I learned by building something slightly too hard and asking a lot of people a lot of questions. At SkyServe I started with an app that finds active fires in satellite images and ended up co-writing a research paper. At UC Berkeley I worked on radiation data. At Space Copy I interned with a team working on manufacturing for the Moon.</p>
-        <p>I like problems where the data already exists, nobody can read it, and somebody needs it by tonight.</p>
-        <p>When I’m not doing that, I teach coding and space camps, which more than 500 kids have joined so far, and I play flute at retirement homes.</p>
-      </div>
-      <figure><img src="img/flute.jpg" width="442" height="463" loading="lazy" alt="Bhavishyaa Vignesh playing the flute"><figcaption>Carnatic and Western, depending on the day.</figcaption></figure>
-    </div>
-    
+    <p class="big">One day I was walking home from school with my two best friends and the whole sky was amber. One of them asked what it was, and I didn’t have an answer. I’ve been working on that answer ever since.</p>
+    <p class="hint">Move across the sky to clear the smoke.</p>
   </div>
+</section>
+<section class="who-am">
+  <figure><img class="swath" src="img/speaking.jpg" width="1035" height="869" loading="lazy" alt="Bhavishyaa Vignesh mid-sentence with a microphone, one hand held out"></figure>
+  <div>
+    <p class="big">I like problems where the data already exists, nobody can read it, and somebody needs it by tonight.</p>
+    <p>I’m a student, and most of what I know about satellites I learned by building something slightly too hard and asking a lot of people a lot of questions.</p>
+  </div>
+</section>
+<section class="stints">
+  <div class="wrap">
+    <h3>Where I learned it</h3>
+    <ul>
+      <li><b>SkyServe</b><span>I started with an app that finds active fires in satellite images and ended up co-writing a research paper.</span></li>
+      <li><b>UC Berkeley</b><span>I worked on radiation data with the RadWatch team.</span></li>
+      <li><b>Space Copy</b><span>I interned with a team working on manufacturing for the Moon.</span></li>
+    </ul>
+  </div>
+</section>
+<section class="life">
+  <figure class="l1"><img class="swath" src="img/robotics.jpg" width="900" height="1448" loading="lazy" alt="Bhavishyaa Vignesh leaning over a robotics table, setting up a LEGO robot"><figcaption>FIRST LEGO League, team 5875.</figcaption></figure>
+  <p class="l2">I teach coding and space camps. More than 500 kids have joined so far.</p>
+  <figure class="l3"><img class="swath" src="img/flute.jpg" width="562" height="503" loading="lazy" alt="Bhavishyaa Vignesh playing the flute"><figcaption>Carnatic and Western, depending on the day.</figcaption></figure>
+  <p class="l4">And I play flute at retirement homes.</p>
 </section>
 </div>
 
@@ -375,9 +453,7 @@
     <h2>Working on something in orbit? Tell me.</h2>
     <ul>
       <li><a href="https://www.linkedin.com/in/bhavishyaa-vignesh-217626216"><b>LinkedIn</b><span>Best way to reach me</span></a></li>
-      <li><a href="https://x.com/bhavicodey"><b>X</b><span>@bhavicodey</span></a></li>
       <li><a href="https://github.com/bhavicodey"><b>GitHub</b><span>Code</span></a></li>
-      <li><a href="https://bhavishyaavignesh.substack.com"><b>Newsletter</b><span>Longer updates</span></a></li>
     </ul>
   </div>
 </section>
