@@ -273,3 +273,9 @@ figcaption,.fine{font-size:15px;line-height:1.4;color:var(--grey);margin-top:10p
   .hero-pic img{height:108%;object-position:58% 0}.hero h1{font-size:min(15vw,17svh)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .swath{-webkit-mask:none;mask:none}}
+
+.japan{background:var(--red);color:#fff;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:0 5vw;padding:0 var(--gut) 0 0}
+.japan figure{margin:0}.japan img{display:block;width:100%;height:auto}
+.japan h2{font-size:clamp(56px,6.6vw,120px);line-height:.84;margin:0 0 26px}
+.japan-copy p{max-width:30em}.japan-copy p+p{margin-top:18px}.japan-copy .big{max-width:20em}.japan+.index{padding-top:clamp(50px,6vw,90px)}
+@media(max-width:900px){.japan{grid-template-columns:minmax(0,1fr);padding:0 0 44px;gap:30px}.japan-copy{padding:0 var(--gut)}}
